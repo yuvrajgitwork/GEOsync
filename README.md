@@ -1,1 +1,2 @@
 # GEOsync
+Generative Engine Optimization 
